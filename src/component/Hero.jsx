@@ -1,5 +1,5 @@
 import React from "react";
-import "./Home.css";
+import "./Hero.css";
 import Box from "@mui/material/Box";
 import Slider from "react-slick";
 import Typography from "@mui/material/Typography";
@@ -16,7 +16,8 @@ import CountUp from "react-countup";
 import Button from "@mui/material/Button";
 import myimage from "../images/myimage.jpg";
 
-function Home() {
+
+function Hero() {
   const settings = {
     dots: true,
     infinite: true,
@@ -392,7 +393,7 @@ function Home() {
                           backgroundColor: "#ff5722",
                           position: "absolute",
                           top: -15,
-                          right:0,
+                          right: 0,
                           transform: "translateX(40%)",
                         }}
                       />
@@ -435,7 +436,7 @@ function Home() {
                           backgroundColor: "#ff5722",
                           position: "absolute",
                           top: -15,
-                          right:0,
+                          right: 0,
                           transform: "translateX(40%)",
                         }}
                       />
@@ -477,7 +478,7 @@ function Home() {
                           backgroundColor: "#ff5722",
                           position: "absolute",
                           top: -15,
-                          right:0,
+                          right: 0,
                           transform: "translateX(40%)",
                         }}
                       />
@@ -638,7 +639,7 @@ function Home() {
                       paddingBottom: "20px",
                     }}
                   >
-                    <Box  display={"flex"} gap={2}>
+                    <Box display={"flex"} gap={2}>
                       <Typography variant="h6" color="#aaa">
                         Number of rooms
                       </Typography>
@@ -649,10 +650,10 @@ function Home() {
                     sx={{
                       borderBottom: "1px solid #eee",
                       marginBottom: "10px",
-                      paddingBottom: "20px"
+                      paddingBottom: "20px",
                     }}
                   >
-                    <Box  display={"flex"} gap={2}>
+                    <Box display={"flex"} gap={2}>
                       <Typography variant="h6" color="#aaa">
                         Packing Available
                       </Typography>
@@ -690,33 +691,27 @@ function Home() {
             </Grid>
             <Grid size={3}>
               <Typography variant="body2">Extra Info About Property</Typography>
-              <Typography variant="body2" sx={{marginTop:"15px"}}>
+              <Typography variant="body2" sx={{ marginTop: "15px" }}>
                 Lorem ipsum dolor sit amet, consectetur adipiscing elit, do
                 eiusmod tempor pack incididunt ut labore et dolore magna aliqua
                 quised ipsum suspendisse.
               </Typography>
-              <Typography variant="body2" sx={{marginTop:"15px"}}>
+              <Typography variant="body2" sx={{ marginTop: "15px" }}>
                 When you need free CSS templates, you can simply type TemplateMo
                 in any search engine website. In addition, you can type
                 TemplateMo Portfolio, TemplateMo One Page Layouts, etc.
               </Typography>
             </Grid>
           </Grid>
+          
         </Container>
+        
       </Box>
-      <Box sx={
-        {marginTop:"50px"}
-      }>
-        <Box sx={{
-          textAlign:'center'
-        }}>
-          <Typography variant="h6">| Properties</Typography>
-          <Typography variant="h4" sx={{width:"30% ",}}>We Provide The Best Property You Like</Typography>
-        </Box>
-      </Box>
+    
+      
+      
     </>
   );
 }
 
-
-export default Home;
+export default Hero;
